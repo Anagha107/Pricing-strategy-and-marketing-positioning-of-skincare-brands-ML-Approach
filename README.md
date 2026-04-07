@@ -75,15 +75,6 @@ project-folder/
 
 ---
 
-## Future Improvements
-
-* Convert HTML back to `.ipynb` for reproducibility
-* Deploy as an interactive dashboard
-* Improve model accuracy with advanced techniques
-* Add more feature engineering and tuning
-
----
-
 ## Author
 
 Anagha BG
