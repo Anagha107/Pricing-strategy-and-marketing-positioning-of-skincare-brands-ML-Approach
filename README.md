@@ -2,20 +2,20 @@
 
 ## Overview
 
-This project focuses on analyzing product review data and applying machine learning techniques to extract insights and make predictions.
+This project analyzes product review data and applies machine learning techniques to extract insights and build predictive models.
 
-The workflow includes data cleaning, feature engineering, clustering, and classification, all performed using Python-based data science libraries.
+The workflow includes data cleaning, feature engineering, clustering, and classification, implemented using a Jupyter Notebook.
 
 ---
 
 ## Features
 
 * Data preprocessing and cleaning using **Pandas**
-* Handling missing values and type conversion
+* Handling missing values and data transformation
 * Feature engineering (e.g., price tiers)
 * Clustering using **KMeans**
 * Classification using **Random Forest**
-* Visualization using **Matplotlib** and **Seaborn**
+* Data visualization using **Matplotlib** and **Seaborn**
 
 ---
 
@@ -24,7 +24,6 @@ The workflow includes data cleaning, feature engineering, clustering, and classi
 * Exploratory Data Analysis (EDA)
 * Unsupervised Learning (Clustering)
 * Supervised Learning (Classification)
-* Data Visualization
 
 ---
 
@@ -36,47 +35,55 @@ The workflow includes data cleaning, feature engineering, clustering, and classi
 * Scikit-learn
 * Matplotlib
 * Seaborn
+* Jupyter Notebook
 
 ---
 
 ## Project Structure
 
-```
+```id="lrfm9u"
 project-folder/
 │
-├── analysis.html      # Exported notebook with code and outputs
-├── THESIS.pdf         # Detailed project documentation/report
-└── README.md          # Project documentation
+├── analysis.ipynb     # Main notebook (code + outputs)
+├── THESIS.pdf         # Detailed project report
+├── README.md          # Project documentation
 ```
 
 ---
 
-## How to Use
+## How to Run
 
-1. Download or clone the repository
-2. Open the `analysis.html` file in any web browser
-3. View the complete workflow, code, and results
-
----
-
-## Note
-
-* This project is currently available as an **HTML export of a Jupyter Notebook**
-* To rerun the code, the notebook (`.ipynb`) or script (`.py`) version would be required
+1. Clone the repository
+2. Open `analysis.ipynb` using **Jupyter Notebook / Jupyter Lab / VS Code**
+3. Run all cells to reproduce results
 
 ---
 
 ## Outcomes
 
 * Cleaned and structured dataset
-* Customer/product segmentation using clustering
-* Predictive model for recommendation analysis
-* Visual insights into pricing, ratings, and reviews
+* Product segmentation using **KMeans clustering**
+* Predictive insights using **Random Forest classification**
+* Visual analysis of ratings, pricing, and review patterns
+
+---
+
+## Notes
+
+* Ensure required libraries are installed before running the notebook
+* Update dataset file paths if necessary
+
+---
+
+## Future Improvements
+
+* Hyperparameter tuning for better model performance
+* Add more advanced models (XGBoost, Neural Networks)
+* Deploy as an interactive web dashboard
+* Improve feature engineering
 
 ---
 
 ## Author
 
 Anagha BG
-
----
