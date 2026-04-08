@@ -1,4 +1,4 @@
-# Product Review Analysis & Machine Learning
+# Pricing strategy and marketing positioning of skincare brands - ML Approach
 
 ## Overview
 
